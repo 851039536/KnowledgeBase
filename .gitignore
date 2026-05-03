@@ -1,0 +1,92 @@
+# IDE
+.idea/
+*.sln.DotSettings.user
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# .NET
+*.nupkg
+*.dll
+*.exe
+*.pdb
+*.dbmdl
+*.jfm
+*.pfx
+*.publishsettings
+node_modules/
+
+# NuGet
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nupkg
+**/packages.config
+
+# JavaScript/TypeScript
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.eslintcache
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# AI / ML
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+data/raw/
+data/processed/
+checkpoints/
+wandb/
+lightning_logs/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editor temp files
+*~
+*.bak
+*.tmp
